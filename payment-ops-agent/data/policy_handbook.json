@@ -1,0 +1,21 @@
+{
+  "routing_policies": {
+    "max_switches_per_hour": 3,
+    "min_cooldown_seconds": 300,
+    "allowed_backup_banks": [
+      "ICICI",
+      "Razorpay",
+      "Paytm"
+    ]
+  },
+  "risk_policies": {
+    "high_risk_requires_approval": true,
+    "auto_fix_confidence_threshold": 80,
+    "max_traffic_percentage_switch": 50
+  },
+  "incident_response": {
+    "latency_threshold_seconds": 3.0,
+    "failure_rate_threshold_percent": 5.0,
+    "auto_rollback_on_failure": true
+  }
+}
